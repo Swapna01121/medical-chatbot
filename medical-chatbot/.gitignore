@@ -1,0 +1,4 @@
+PINECONE_API_KEY=pcsk-xxxxx
+GROQ_API_KEY=gsk-xxxxx
+#PINECONE_ENVIRONMENT=us-east1-gcp
+#PINECONE_INDEX_NAME=medical-bot
